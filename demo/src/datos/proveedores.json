@@ -1,0 +1,50 @@
+[
+  {
+    "nombre": "Agencia de marketing",
+    "servicio": "Campañas y segmentación",
+    "accesoHoy": "Réplica directa de la base de compras + planilla compartida",
+    "accesoCapa": "Pasarela: solo segmentos seudonimizados y agregados",
+    "contrato": false,
+    "datosSensibles": true
+  },
+  {
+    "nombre": "Proveedor CRM",
+    "servicio": "Plataforma de fidelización",
+    "accesoHoy": "Recibe RUT + categoría terapéutica",
+    "accesoCapa": "Recibe ID seudónimo, sin categoría terapéutica",
+    "contrato": true,
+    "datosSensibles": true
+  },
+  {
+    "nombre": "Agencia de desarrollo web",
+    "servicio": "Mantención e-commerce y app",
+    "accesoHoy": "VPN abierta + usuario admin compartido",
+    "accesoCapa": "ZTNA por aplicación, cuenta nominativa con MFA",
+    "contrato": true,
+    "datosSensibles": false
+  },
+  {
+    "nombre": "Soporte POS (externo)",
+    "servicio": "Soporte de cajas",
+    "accesoHoy": "Escritorio remoto permanente",
+    "accesoCapa": "ZTNA con sesión grabada y aprobación por ticket",
+    "contrato": false,
+    "datosSensibles": false
+  },
+  {
+    "nombre": "Proveedor ERP",
+    "servicio": "Facturación",
+    "accesoHoy": "VPN sitio a sitio",
+    "accesoCapa": "ZTNA, zona corporativa únicamente",
+    "contrato": true,
+    "datosSensibles": false
+  },
+  {
+    "nombre": "Proveedor de remuneraciones",
+    "servicio": "Nómina",
+    "accesoHoy": "Carga manual de planillas por correo",
+    "accesoCapa": "Integración por API con cifrado",
+    "contrato": true,
+    "datosSensibles": true
+  }
+]

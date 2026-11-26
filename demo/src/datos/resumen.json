@@ -1,0 +1,8 @@
+{
+  "generado": "determinista (semilla 21719)",
+  "clientes": 600,
+  "compras": 2125,
+  "comprasSensibles": 1781,
+  "conConsentimientoMarketing": 356,
+  "conConsentimientoSalud": 218
+}

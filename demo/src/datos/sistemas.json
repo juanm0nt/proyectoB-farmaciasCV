@@ -1,0 +1,221 @@
+[
+  {
+    "id": "pos",
+    "nombre": "POS de sucursales",
+    "tipo": "Sistema heredado",
+    "ubicacion": "Local · 48 sucursales",
+    "pais": "Chile",
+    "dueno": "Operaciones",
+    "registros": 2400000,
+    "usuariosConAcceso": 610,
+    "conservacionHoy": "Indefinida",
+    "proveedores": [
+      "Soporte POS (externo)"
+    ],
+    "zona": "Sucursales / POS",
+    "muestra": {
+      "rut_cliente": "17.166.335-0",
+      "sku": "7801234567",
+      "descripcion": "Metformina 850 mg x30",
+      "monto": 4990,
+      "fecha": "2024-01-26",
+      "cajero": "caja03"
+    }
+  },
+  {
+    "id": "ecom",
+    "nombre": "Base e-commerce",
+    "tipo": "Base de datos (PostgreSQL)",
+    "ubicacion": "Cloud · región São Paulo",
+    "pais": "Brasil",
+    "dueno": "E-commerce",
+    "registros": 860000,
+    "usuariosConAcceso": 74,
+    "conservacionHoy": "Indefinida",
+    "proveedores": [
+      "Agencia de desarrollo web"
+    ],
+    "zona": "E-commerce (DMZ)",
+    "muestra": {
+      "nombre": "Josefa González Morales",
+      "email": "josefa.gonzalez98@correo-ficticio.cl",
+      "telefono": "+56 9 9615 6123",
+      "direccion": "Calle Ficticia 850, Punta Arenas",
+      "producto": "Metformina 850 mg x30",
+      "receta_adjunta": "receta_88231.pdf"
+    }
+  },
+  {
+    "id": "app",
+    "nombre": "Backend app móvil",
+    "tipo": "API + base NoSQL",
+    "ubicacion": "Cloud · región São Paulo",
+    "pais": "Brasil",
+    "dueno": "E-commerce",
+    "registros": 310000,
+    "usuariosConAcceso": 22,
+    "conservacionHoy": "Indefinida",
+    "proveedores": [
+      "Agencia de desarrollo web"
+    ],
+    "zona": "E-commerce (DMZ)",
+    "muestra": {
+      "user_id": "u_99812",
+      "email": "josefa.gonzalez98@correo-ficticio.cl",
+      "push_token": "fcm:AAAA…",
+      "ultima_ubicacion": "-41.4689,-72.9411",
+      "favoritos": "Metformina 850 mg x30"
+    }
+  },
+  {
+    "id": "fidel",
+    "nombre": "CRM de fidelización",
+    "tipo": "SaaS",
+    "ubicacion": "Cloud · EE.UU.",
+    "pais": "EE.UU.",
+    "dueno": "Marketing",
+    "registros": 540000,
+    "usuariosConAcceso": 41,
+    "conservacionHoy": "Indefinida",
+    "proveedores": [
+      "Agencia de marketing",
+      "Proveedor CRM"
+    ],
+    "zona": "Proveedores",
+    "muestra": {
+      "rut": "17.166.335-0",
+      "nombre": "Josefa González Morales",
+      "edad": 48,
+      "puntos": 1840,
+      "categoria_frecuente": "Diabetes",
+      "principio_activo": "metformina"
+    }
+  },
+  {
+    "id": "compras",
+    "nombre": "Base histórica de compras",
+    "tipo": "Data warehouse",
+    "ubicacion": "Data center propio · Puerto Montt",
+    "pais": "Chile",
+    "dueno": "TI",
+    "registros": 9700000,
+    "usuariosConAcceso": 214,
+    "conservacionHoy": "Desde 2012",
+    "proveedores": [
+      "Agencia de marketing (réplica directa)"
+    ],
+    "zona": "Enclave de datos sensibles",
+    "muestra": {
+      "rut_cliente": "17.166.335-0",
+      "fecha": "2024-01-26",
+      "principio_activo": "metformina",
+      "categoria_terapeutica": "Diabetes",
+      "diagnostico": "Diabetes mellitus tipo 2 (E11)",
+      "medico_rut": "13.673.729-5"
+    }
+  },
+  {
+    "id": "recetas",
+    "nombre": "Repositorio de recetas escaneadas",
+    "tipo": "Servidor de archivos",
+    "ubicacion": "Data center propio · Puerto Montt",
+    "pais": "Chile",
+    "dueno": "Químicos farmacéuticos",
+    "registros": 1150000,
+    "usuariosConAcceso": 96,
+    "conservacionHoy": "Indefinida",
+    "proveedores": [],
+    "zona": "Enclave de datos sensibles",
+    "muestra": {
+      "archivo": "receta_88231.pdf",
+      "paciente": "Josefa González Morales",
+      "rut_paciente": "17.166.335-0",
+      "diagnostico": "Episodio depresivo (F32)",
+      "medicamento": "sertralina 50 mg"
+    }
+  },
+  {
+    "id": "factura",
+    "nombre": "Facturación electrónica",
+    "tipo": "ERP",
+    "ubicacion": "Data center propio · Puerto Montt",
+    "pais": "Chile",
+    "dueno": "Finanzas",
+    "registros": 3200000,
+    "usuariosConAcceso": 58,
+    "conservacionHoy": "6 años",
+    "proveedores": [
+      "Proveedor ERP"
+    ],
+    "zona": "Red corporativa",
+    "muestra": {
+      "folio": "B-0045521",
+      "rut_receptor": "17.166.335-0",
+      "razon_social": "Josefa González Morales",
+      "monto_neto": 4193,
+      "iva": 797
+    }
+  },
+  {
+    "id": "drive",
+    "nombre": "Planilla compartida \"segmentos_campaña\"",
+    "tipo": "Archivo en nube colaborativa",
+    "ubicacion": "Cloud · EE.UU.",
+    "pais": "EE.UU.",
+    "dueno": "Marketing (sin dueño formal)",
+    "registros": 48000,
+    "usuariosConAcceso": 19,
+    "conservacionHoy": "Indefinida",
+    "proveedores": [
+      "Agencia de marketing"
+    ],
+    "zona": "Proveedores",
+    "muestra": {
+      "nombre": "Josefa González Morales",
+      "telefono": "+56 9 9615 6123",
+      "email": "josefa.gonzalez98@correo-ficticio.cl",
+      "segmento": "Crónicos — antidepresivos",
+      "ultima_compra": "2024-01-26"
+    }
+  },
+  {
+    "id": "backup",
+    "nombre": "Backups nocturnos",
+    "tipo": "Almacenamiento de objetos",
+    "ubicacion": "Cloud · región São Paulo",
+    "pais": "Brasil",
+    "dueno": "TI",
+    "registros": 0,
+    "usuariosConAcceso": 6,
+    "conservacionHoy": "Indefinida, sin cifrar",
+    "proveedores": [],
+    "zona": "Red corporativa",
+    "muestra": {
+      "archivo": "dump_compras_2026-10-31.sql.gz",
+      "contiene": "rut_cliente, principio_activo, diagnostico",
+      "cifrado": "no"
+    }
+  },
+  {
+    "id": "rrhh",
+    "nombre": "Remuneraciones y RR.HH.",
+    "tipo": "SaaS",
+    "ubicacion": "Cloud · Chile",
+    "pais": "Chile",
+    "dueno": "Personas",
+    "registros": 1900,
+    "usuariosConAcceso": 9,
+    "conservacionHoy": "Indefinida",
+    "proveedores": [
+      "Proveedor de remuneraciones"
+    ],
+    "zona": "Red corporativa",
+    "muestra": {
+      "rut_trabajador": "10.387.275-8",
+      "nombre": "Carolina Gutiérrez",
+      "cargo": "Auxiliar de farmacia",
+      "licencia_medica": "sí (3 días)",
+      "cuenta_bancaria": "00-123-45678-9"
+    }
+  }
+]
