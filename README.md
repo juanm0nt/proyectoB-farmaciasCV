@@ -4,7 +4,14 @@
 
 > Proyecto académico. «CruzVerde» es el caso de estudio entregado por el curso; **todos los datos son ficticios** y el proyecto no tiene relación con ninguna empresa real. Los plazos del plan son referenciales.
 
-**Equipo:** Juan Monteverde · Joan Farfan (equipo de arquitectura, seguridad y cumplimiento tecnológico)
+## Equipo
+
+| Integrante | Rol |
+|---|---|
+| **Juan Monteverde** | Líder de Proyecto |
+| **Joan Farfan** | Asesor Técnico y Asesor Financiero |
+
+Detalle de responsabilidades en [`docs/00-equipo-y-roles.md`](docs/00-equipo-y-roles.md).
 
 ---
 
@@ -33,13 +40,18 @@ Una **capa delgada de seis módulos** por la que pasa todo acceso a datos. Ning�
 
 ```
 ├── demo/          Prototipo navegable de la Capa de Confianza (React + Vite)
-├── docs/          Propuesta de solución para el cliente
+├── docs/          Propuesta Técnica (PT) y Propuesta Financiera (PF)
+│   ├── 00-equipo-y-roles.md
 │   ├── 01-diagnostico.md
 │   ├── 02-arquitectura.md         diseño detallado de los 6 módulos
 │   ├── 03-matriz-ley-control.md   marco legal y traducción técnico-legal
 │   ├── 04-hoja-de-ruta.md         fases e indicadores
 │   ├── 05-gobierno-y-costos.md    comité, RACI, costo relativo, riesgos
-│   └── 06-alcance.md              real / simulado / eliminado + decisiones
+│   ├── 06-alcance.md              real / simulado / recortado + decisiones
+│   ├── 07-propuesta-financiera.md inversión, retorno y sensibilidad
+│   ├── modelo_economico.py        calcula las cifras de la PF
+│   ├── 08-recomendaciones-futuras.md
+│   └── 09-lecciones-y-autoevaluacion.md
 ├── kit/           Kit operativo listo para usar
 │   ├── playbook-doble-reloj.md
 │   ├── plantillas/                ANCI, Agencia de Datos, aviso a clientes
@@ -103,5 +115,6 @@ node scripts/exportar-kit.mjs    # regenera kit/rat.csv y kit/matriz-iam.csv
 | Kit operativo (playbook, plantillas, RAT, IAM, EIPD, ARCOP, conservación) | ✅ |
 | Demo navegable (5 módulos) | ✅ |
 | Portal ARCOP y gestor de consentimientos funcionales | ❌ Fuera de alcance (ver `docs/06-alcance.md`) |
-| Costos en pesos | ❌ Requiere cotizaciones reales |
+| Propuesta Financiera: inversión, retorno y sensibilidad | ✅ Estimaciones referenciales (faltan cotizaciones reales) |
+| Recomendaciones futuras, lecciones aprendidas y autoevaluación | ✅ |
 | Verificación de cada artículo contra el texto oficial en BCN | ⚠️ Parcial: vigencias y plazos de reporte verificados; numeración de artículos desde fuentes secundarias |

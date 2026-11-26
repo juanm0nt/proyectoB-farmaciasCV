@@ -34,7 +34,7 @@ La demo está escrita para un cliente sin conocimientos técnicos: no muestra es
 | Backend y base de datos reales | La demo es estática y se ejecuta localmente, para que nada dependa de un servidor el día de la presentación |
 | Portal ARCOP funcional | Se documenta el procedimiento (`kit/procedimiento-arcop.md`); la pantalla quedó fuera por tiempo |
 | Interfaz del gestor de consentimientos | La demo usa el consentimiento como dato; el diseño queda en la propuesta |
-| Costos en pesos | Requieren cotizaciones reales; se entrega costo relativo |
+| Cotizaciones reales de proveedores | Se usan estimaciones referenciales con supuestos explícitos (`docs/07`) |
 
 ## Registro de decisiones
 

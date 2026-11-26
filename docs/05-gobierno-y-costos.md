@@ -30,7 +30,7 @@ R = responsable · A = aprueba · C = consultado · I = informado
 
 ## Costo relativo por módulo
 
-Los montos en pesos requieren cotizaciones reales; se entrega el costo relativo.
+Los montos estimados en pesos, el retorno y la sensibilidad están en la Propuesta Financiera (`docs/07-propuesta-financiera.md`).
 
 | Módulo | Costo relativo | Opción abierta | Opción comercial / cloud |
 |---|---|---|---|
