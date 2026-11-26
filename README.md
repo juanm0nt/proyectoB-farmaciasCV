@@ -53,15 +53,15 @@ Una **capa delgada de seis módulos** por la que pasa todo acceso a datos. Ning�
 
 ## La demo
 
-La demo se ejecuta localmente (no se publica en línea).
+Un recorrido guiado de 5 pasos pensado para un cliente **sin conocimientos técnicos**: preguntas simples, comparaciones «hoy vs. con la Capa de Confianza» y animaciones. El detalle técnico está en `docs/` y en la presentación. La demo se ejecuta localmente (no se publica en línea).
 
-| Pantalla | Qué se puede hacer | Real | Simulado |
+| Paso | Pregunta | Qué se hace | Lógica real por dentro |
 |---|---|---|---|
-| 1 · Mapa vivo | Ejecutar el descubrimiento, ver campos clasificados y hallazgos, descargar el RAT | Clasificador por reglas, RAT en CSV | Conectores a los sistemas |
-| 2 · Identidad | Ver la misma ficha de cliente como cajero, químico, marketing, TI…; comparar hoy vs. con la capa | Enmascaramiento por rol | Proveedor de identidad |
-| 3 · Pasarela | Pedir un segmento como agencia de marketing; tokenizar, destokenizar por rol y rotar llave | Consentimiento, HMAC, k-anonimato, AES-GCM, bitácora encadenada | Autenticación ZTNA |
-| 4 · Torre de control | Simular un ransomware con y sin protocolo; ver los dos relojes y las plantillas | Plazos y plantillas | Incidente y SIEM/EDR |
-| 5 · Panel | Mover el plan de 11 meses y ver indicadores y estado de H1–H8 | — | Avance del plan |
+| 1 · Tus datos | ¿Sabes dónde están los datos de tus clientes? | Buscar los datos en 10 sistemas, ver qué guarda cada uno y sus problemas, descargar el inventario | Clasificador por reglas, inventario en CSV |
+| 2 · Quién ve qué | ¿Quién puede ver la ficha de un cliente? | Ver la misma ficha como químico, cajero, agencia, técnico o atacante; comparar hoy vs. con la capa | Enmascaramiento por rol, cifrado AES-256-GCM |
+| 3 · Marketing | ¿Qué recibe la agencia de marketing? | Enviar el pedido de la agencia por la capa y ver cómo se convierte en grupos anónimos | Consentimiento, código anónimo HMAC-SHA256, k-anonimato (k = 5) |
+| 4 · Un ataque | ¿Qué pasa si hackean la tienda online? | Simular un ataque con dos farmacias en paralelo, con y sin preparación | Plazos legales del doble reloj |
+| 5 · El plan | ¿Cómo y en cuánto tiempo se resuelve? | Ver el plan de 11 meses avanzar y los 8 problemas pasar a «resuelto» | — (avance simulado) |
 
 ### Ejecutar localmente
 
@@ -85,7 +85,7 @@ node scripts/exportar-kit.mjs    # regenera kit/rat.csv y kit/matriz-iam.csv
 
 | Uso | Herramienta |
 |---|---|
-| Demo | React 19 + Vite, sin backend (sitio estático) |
+| Demo | React 19 + Vite, sin backend (sitio estático) · íconos lucide-react |
 | Criptografía real en la demo | Web Crypto API del navegador (HMAC-SHA256, AES-256-GCM, SHA-256) |
 | Datos | JSON ficticios generados con semilla fija (`demo/scripts/generar-datos.mjs`) |
 | Tipografías | Inter, JetBrains Mono (empaquetadas, funcionan sin internet) |

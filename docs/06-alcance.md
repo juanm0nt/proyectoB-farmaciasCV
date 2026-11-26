@@ -2,6 +2,8 @@
 
 ## Qué es real, qué es simulado y qué quedó fuera
 
+La demo está escrita para un cliente sin conocimientos técnicos: no muestra esta clasificación en pantalla. El detalle técnico vive en estos documentos y en la presentación.
+
 ### Real (se ejecuta en el navegador)
 
 | Pieza | Dónde |
@@ -11,9 +13,9 @@
 | Bitácora de auditoría con hash SHA-256 encadenado | `demo/src/lib/cripto.js` |
 | Filtro de consentimiento y k-anonimato (k = 5) con generalización | `demo/src/modulos/Pasarela.jsx` |
 | Clasificador de campos en 4 niveles | `demo/src/lib/clasificador.js` |
-| Generación del RAT en CSV | `demo/src/modulos/MapaVivo.jsx` |
+| Generación del inventario de datos en CSV (el RAT completo está en `kit/rat.csv`) | `demo/src/modulos/MapaVivo.jsx` |
 | Enmascaramiento de la ficha de cliente según rol | `demo/src/lib/roles.js` |
-| Cálculo de plazos del doble reloj y plantillas prellenadas | `demo/src/modulos/TorreControl.jsx` |
+| Cálculo de plazos del doble reloj y aviso al cliente | `demo/src/modulos/TorreControl.jsx` |
 
 ### Simulado (representado con datos ficticios)
 
@@ -45,4 +47,5 @@
 | Plazos en meses relativos | Proyecto teórico; no se fijan fechas reales |
 | Mantener el plan pese a la Ley 21.855 | La 21.663 ya rige; el plan de 11 meses termina antes del 15-oct-2027 |
 | Demo estática con datos ficticios, ejecutada localmente | Robustez en la presentación; ningún dato real; sin publicación en línea |
+| Demo en lenguaje simple; el detalle técnico en docs/ y la presentación | El cliente no necesita conocer las tecnologías para entender el valor |
 | Entregable = demo + propuesta + kit | El cliente ve el sistema, entiende el plan y se lleva herramientas listas para usar |

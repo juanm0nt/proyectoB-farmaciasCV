@@ -1,66 +1,57 @@
-export function Insignia({ tipo, children }) {
+import { useEffect, useRef, useState } from 'react';
+import { Sparkles } from 'lucide-react';
+
+export function Escena({ paso, pregunta, bajada, children }) {
   return (
-    <span className={`insignia ${tipo}`}>
-      {(tipo === 'real' || tipo === 'simulado') && <span className="punto" />}
+    <div className="escena">
+      <div className="escena-cabeza">
+        {paso && <div className="kicker">{paso}</div>}
+        <h1>{pregunta}</h1>
+        {bajada && <p className="bajada">{bajada}</p>}
+      </div>
       {children}
-    </span>
-  );
-}
-
-export function Encabezado({ kicker, titulo, bajada, real, simulado, hallazgos = [], leyes = [] }) {
-  return (
-    <header className="encabezado">
-      <div>
-        <div className="kicker">{kicker}</div>
-        <h1>{titulo}</h1>
-        <p className="bajada">{bajada}</p>
-      </div>
-      <div className="encabezado-meta">
-        <div className="fila">
-          {real && <Insignia tipo="real">Real: {real}</Insignia>}
-          {simulado && <Insignia tipo="simulado">Simulado: {simulado}</Insignia>}
-        </div>
-        <div className="fila">
-          {hallazgos.map((h) => <Insignia key={h} tipo="hallazgo">Resuelve {h}</Insignia>)}
-        </div>
-        <div className="fila">
-          {leyes.map((l) => <Insignia key={l} tipo="ley">{l}</Insignia>)}
-        </div>
-      </div>
-    </header>
-  );
-}
-
-export function Cifra({ valor, etiqueta, tono }) {
-  return (
-    <div className="tarjeta">
-      <div className={`cifra ${tono || ''}`}>{valor}</div>
-      <div className="cifra-etq">{etiqueta}</div>
     </div>
   );
 }
 
-export function Conmutador({ opciones, valor, onCambio }) {
+export function Conclusion({ children }) {
   return (
-    <div className="conmutador" role="tablist">
-      {opciones.map((o) => (
-        <button key={o.valor} className={`${valor === o.valor ? 'activo' : ''} ${o.tono || ''}`} onClick={() => onCambio(o.valor)}>
-          {o.etiqueta}
-        </button>
-      ))}
+    <div className="conclusion">
+      <div className="icono"><Sparkles size={22} /></div>
+      <div>{children}</div>
     </div>
   );
 }
 
-export function Aviso({ tono = 'info', titulo, children }) {
+export function Interruptor({ valor, onCambio }) {
   return (
-    <div className={`aviso ${tono}`}>
-      <div>
-        {titulo && <strong>{titulo}</strong>}
-        {children}
-      </div>
+    <div className="interruptor" role="tablist" aria-label="Comparar hoy con la Capa de Confianza">
+      <button className={`hoy ${valor === 'hoy' ? 'activo' : ''}`} onClick={() => onCambio('hoy')}>Hoy</button>
+      <button className={`capa ${valor === 'capa' ? 'activo' : ''}`} onClick={() => onCambio('capa')}>Con la Capa de Confianza</button>
     </div>
   );
+}
+
+/** Número que sube animado hasta `valor`. */
+export function Contador({ valor, duracion = 900 }) {
+  const [n, setN] = useState(0);
+  const desde = useRef(0);
+  useEffect(() => {
+    const inicio = performance.now();
+    const origen = desde.current;
+    let id;
+    const paso = (t) => {
+      const p = Math.min(1, (t - inicio) / duracion);
+      const e = 1 - Math.pow(1 - p, 3);
+      const v = Math.round(origen + (valor - origen) * e);
+      setN(v);
+      if (p < 1) id = requestAnimationFrame(paso);
+      else desde.current = valor;
+    };
+    id = requestAnimationFrame(paso);
+    return () => cancelAnimationFrame(id);
+  }, [valor, duracion]);
+  return <>{n.toLocaleString('es-CL')}</>;
 }
 
 export const fmt = (n) => n.toLocaleString('es-CL');
