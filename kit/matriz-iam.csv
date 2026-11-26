@@ -1,0 +1,8 @@
+﻿rol,mfa,Identificación,Contacto,Compras generales,Compras con receta,Recetas y diagnósticos,Facturación,nota
+"Químico farmacéutico","Obligatorio","Completo","Enmascarado","Completo","Completo","Completo","Sin acceso","Necesita la receta para dispensar. Puede destokenizar."
+"Cajero / auxiliar","Obligatorio","Enmascarado","Sin acceso","Completo","Enmascarado","Sin acceso","Completo","Cobra y emite boleta. No ve diagnósticos."
+"Analista e-commerce","Obligatorio","Enmascarado","Completo","Completo","Tokenizado","Sin acceso","Enmascarado","Gestiona despachos; los fármacos aparecen tokenizados."
+"Marketing interno","Obligatorio","Sin acceso","Sin acceso","Solo agregado","Solo agregado","Sin acceso","Sin acceso","Solo segmentos agregados vía pasarela."
+"Proveedor de marketing","Obligatorio","Sin acceso","Sin acceso","Solo agregado","Solo agregado","Sin acceso","Sin acceso","Sin cuenta en las bases. Solo API de la pasarela."
+"Administrador TI","Obligatorio","Tokenizado","Tokenizado","Tokenizado","Tokenizado","Tokenizado","Tokenizado","Administra la infraestructura sin leer contenido (PAM + sesión grabada)."
+"Delegado de datos (DPO)","Obligatorio","Completo","Completo","Completo","Enmascarado","Sin acceso","Sin acceso","Responde derechos ARCOP; acceso justificado y registrado."
