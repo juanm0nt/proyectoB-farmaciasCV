@@ -164,7 +164,7 @@ export default function Pasarela() {
           </div>
 
           <div className="pila">
-            {!res && <Aviso tono="info" titulo="Presiona «Solicitar segmento»">La pasarela procesa la solicitud en vivo con los datos ficticios del segmento elegido.</Aviso>}
+            {!res && <Aviso tono="info" titulo="Presiona «Solicitar segmento»">La pasarela procesa la solicitud en el momento con los datos ficticios del segmento elegido.</Aviso>}
             {res && (
               <>
                 <div className="rejilla r3">

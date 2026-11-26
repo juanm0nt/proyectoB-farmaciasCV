@@ -19,8 +19,8 @@ const SIMULADO = [
   'Avance del plan mes a mes en el panel',
 ];
 const ELIMINADO = [
-  ['Prueba de concepto con Keycloak + Wazuh en contenedores', 'Frágil para una demo en vivo y poco legible para un público no técnico; no cabía en el plazo.'],
-  ['Backend y base de datos reales', 'La demo es estática (GitHub Pages) para que nada dependa de un servidor el día de la presentación.'],
+  ['Prueba de concepto con Keycloak + Wazuh en contenedores', 'Frágil para una demostración y poco legible para un público no técnico; no cabía en el plazo.'],
+  ['Backend y base de datos reales', 'La demo es estática y se ejecuta localmente, para que nada dependa de un servidor el día de la presentación.'],
   ['Portal ARCOP funcional', 'Se documenta el flujo y el plazo en el kit; la pantalla quedó fuera por tiempo.'],
   ['Gestor de consentimientos (interfaz)', 'La demo usa el consentimiento como dato; el diseño del gestor queda en la propuesta.'],
   ['Costos en pesos', 'Requieren cotizaciones reales; se entrega costo relativo por módulo.'],

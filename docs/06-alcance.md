@@ -28,8 +28,8 @@
 
 | Pieza | Motivo |
 |---|---|
-| Prueba de concepto con Keycloak + Wazuh en contenedores | Frágil para una demo en vivo y poco legible para un público no técnico; no cabía en el plazo |
-| Backend y base de datos reales | La demo es estática (GitHub Pages) para que nada dependa de un servidor el día de la presentación |
+| Prueba de concepto con Keycloak + Wazuh en contenedores | Frágil para una demostración y poco legible para un público no técnico; no cabía en el plazo |
+| Backend y base de datos reales | La demo es estática y se ejecuta localmente, para que nada dependa de un servidor el día de la presentación |
 | Portal ARCOP funcional | Se documenta el procedimiento (`kit/procedimiento-arcop.md`); la pantalla quedó fuera por tiempo |
 | Interfaz del gestor de consentimientos | La demo usa el consentimiento como dato; el diseño queda en la propuesta |
 | Costos en pesos | Requieren cotizaciones reales; se entrega costo relativo |
@@ -44,5 +44,5 @@
 | Meta interna de 72 h para la Agencia de Datos | La ley no fija horas («sin dilaciones indebidas») |
 | Plazos en meses relativos | Proyecto teórico; no se fijan fechas reales |
 | Mantener el plan pese a la Ley 21.855 | La 21.663 ya rige; el plan de 11 meses termina antes del 15-oct-2027 |
-| Demo estática con datos ficticios | Robustez en la presentación; ningún dato real |
+| Demo estática con datos ficticios, ejecutada localmente | Robustez en la presentación; ningún dato real; sin publicación en línea |
 | Entregable = demo + propuesta + kit | El cliente ve el sistema, entiende el plan y se lleva herramientas listas para usar |

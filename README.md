@@ -2,8 +2,6 @@
 
 **Programa de cumplimiento de datos personales y ciberseguridad para una cadena de farmacias**: cómo proteger los datos de salud de los clientes sin rehacer los sistemas existentes.
 
-**Demo en vivo:** https://juanm0nt.github.io/proyectoB-farmaciasCV/
-
 > Proyecto académico. «CruzVerde» es el caso de estudio entregado por el curso; **todos los datos son ficticios** y el proyecto no tiene relación con ninguna empresa real. Los plazos del plan son referenciales.
 
 **Equipo:** Juan Monteverde · Joan Farfan (equipo de arquitectura, seguridad y cumplimiento tecnológico)
@@ -50,11 +48,12 @@ Una **capa delgada de seis módulos** por la que pasa todo acceso a datos. Ning�
 │   ├── clasificacion-y-conservacion.md
 │   ├── eipd-fidelizacion.md
 │   └── procedimiento-arcop.md
-├── presentacion/  Guion y capturas de respaldo
-└── .github/workflows/deploy.yml   publica la demo en GitHub Pages
+└── presentacion/  Capturas de respaldo de la demo
 ```
 
 ## La demo
+
+La demo se ejecuta localmente (no se publica en línea).
 
 | Pantalla | Qué se puede hacer | Real | Simulado |
 |---|---|---|---|
@@ -82,10 +81,6 @@ node scripts/generar-datos.mjs   # regenera los datos ficticios (determinista)
 node scripts/exportar-kit.mjs    # regenera kit/rat.csv y kit/matriz-iam.csv
 ```
 
-### Publicación
-
-Cada push a `main` construye la demo y la publica en GitHub Pages (`.github/workflows/deploy.yml`). Requiere, una sola vez: **Settings → Pages → Source: GitHub Actions**.
-
 ## Stack y herramientas
 
 | Uso | Herramienta |
@@ -94,7 +89,6 @@ Cada push a `main` construye la demo y la publica en GitHub Pages (`.github/work
 | Criptografía real en la demo | Web Crypto API del navegador (HMAC-SHA256, AES-256-GCM, SHA-256) |
 | Datos | JSON ficticios generados con semilla fija (`demo/scripts/generar-datos.mjs`) |
 | Tipografías | Inter, JetBrains Mono (empaquetadas, funcionan sin internet) |
-| Publicación | GitHub Actions + GitHub Pages |
 | Herramientas propuestas para producción | Keycloak o IdP comercial · Wazuh o SIEM cloud · KMS del proveedor cloud · ZTNA · HashiCorp Vault (ver `docs/05-gobierno-y-costos.md`) |
 | Marcos de referencia | NIST CSF 2.0 · ISO/IEC 27001 · ISO/IEC 27701 · RGPD (guía interpretativa) |
 
