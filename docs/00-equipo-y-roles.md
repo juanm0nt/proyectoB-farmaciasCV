@@ -27,5 +27,15 @@ El rol financiero está separado del técnico **para evitar un conflicto de inte
 
 ## Reparto de la presentación final (≈ 9 min 25 s)
 
-- **Juan (Líder de Proyecto y Asesor Técnico), ≈ 6 min 30 s:** portada, equipo, visión de éxito y entregables, enfoque e implementación técnica (la solución y los módulos de la demo), plan de 11 meses, alcance del prototipo, recomendaciones futuras y cierre.
-- **Joan (Asesor Financiero), ≈ 2 min 55 s:** problema y dolores (lo que le cuesta a la farmacia), análisis económico, y lecciones aprendidas con la autoevaluación.
+Juan presenta lo que diseñó; Joan presenta cómo se mide, cuánto cuesta y qué decisiones se recomiendan. Así quien evalúa el proyecto no es quien lo diseñó.
+
+| # | Diapositiva | Presenta |
+|---|---|---|
+| 1–2 | Portada · Equipo y roles | Juan |
+| 3–4 | Problema y dolores · Visión de éxito y entregables | Joan |
+| 5–10 | Solución · Mapa vivo · Pasarela · Identidad · Torre de control · Alcance | Juan |
+| 11–14 | Plan de 11 meses · Análisis económico · Recomendaciones · Lecciones y autoevaluación | Joan |
+| 15 | Cierre | Juan |
+
+- **Juan (Líder de Proyecto y Asesor Técnico):** 9 diapositivas, ≈ 4 min 40 s.
+- **Joan (Asesor Financiero):** 6 diapositivas, ≈ 4 min 45 s.

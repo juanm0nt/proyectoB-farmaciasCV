@@ -24,7 +24,7 @@
 | 4 · Análisis económico | ✅ | Diapositiva 12 |
 | 5 · Recomendaciones futuras | ✅ | Diapositiva 13, `docs/08` |
 | 6 · Lecciones aprendidas | ✅ | Diapositiva 14, este documento |
-| Presentación de 10 minutos | ✅ | Guion de ≈ 9 min 30 s |
+| Presentación de 10 minutos | ✅ | ≈ 9 min 25 s, repartidos casi en partes iguales |
 
 ### Qué hicimos bien
 
