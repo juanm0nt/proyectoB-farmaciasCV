@@ -66,7 +66,7 @@ export default function App() {
           </div>
         )}
       </main>
-      <footer className="pie">Demostración con datos ficticios · Caso académico «CruzVerde» · Juan Monteverde (Líder de Proyecto) · Joan Farfan (Asesor Técnico y Financiero)</footer>
+      <footer className="pie">Demostración con datos ficticios · Caso académico «CruzVerde» · Juan Monteverde (Líder de Proyecto y Asesor Técnico) · Joan Farfan (Asesor Financiero)</footer>
     </>
   );
 }

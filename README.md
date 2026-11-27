@@ -8,10 +8,10 @@
 
 | Integrante | Rol |
 |---|---|
-| **Juan Monteverde** | Líder de Proyecto |
-| **Joan Farfan** | Asesor Técnico y Asesor Financiero |
+| **Juan Monteverde** | Líder de Proyecto y Asesor Técnico |
+| **Joan Farfan** | Asesor Financiero |
 
-Detalle de responsabilidades en [`docs/00-equipo-y-roles.md`](docs/00-equipo-y-roles.md).
+El rol financiero está separado del técnico para evitar un conflicto de interés: quien diseña la solución no evalúa si conviene. Detalle en [`docs/00-equipo-y-roles.md`](docs/00-equipo-y-roles.md).
 
 ---
 
